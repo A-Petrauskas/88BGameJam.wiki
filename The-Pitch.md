@@ -24,3 +24,5 @@ Top down 2D prop hunt multiplayer game (web or mobile based). Play in teams swit
 - Automatically generated map?
 - Randomly placed pickups
 - Night time mode with ray casting torch
+- Timer? Hiders win or team with more health
+- More points/health if you're a bigger prop?
