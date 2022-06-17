@@ -1,0 +1,24 @@
+# Top down 2D prop hunt
+
+<img src="https://img.itch.zone/aW1hZ2UvMTAzMDc1Mi81ODg2OTk2LnBuZw==/794x1000/iHaFqp.png" width="500">
+<img src="https://img.itch.zone/aW1hZ2UvMTAzMDc1Mi81ODg2OTkwLnBuZw==/794x1000/GfBx7U.png" width="500">
+
+## Prop abilities
+- Try to find traps to place for seekers
+- Three lives
+- Don't get found, damage/kill seekers with traps
+- Maybe one use knife item
+- Maybes (what do you think?)
+   - Objective to complete while hiding
+
+## Seeker abilities
+- Some object or ability to disarm traps if they spot them
+- Three lives
+- Slash to damage/kill props
+- Extension: ability/power where you can play hot/cold with props (props emit sounds that get louder the closer you are and only extend to a certain distance)
+- Extension: ability/power where you can see trails of props
+
+## General Extensions
+- Automatically generated map?
+- Randomly placed pickups
+- Night time mode with ray casting torch
