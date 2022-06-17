@@ -1,7 +1,7 @@
 # Top down 2D prop hunt
 
-<img src="https://img.itch.zone/aW1hZ2UvMTAzMDc1Mi81ODg2OTk2LnBuZw==/794x1000/iHaFqp.png" width="450">
-<img src="https://img.itch.zone/aW1hZ2UvMTAzMDc1Mi81ODg2OTkwLnBuZw==/794x1000/GfBx7U.png" width="450">
+<img src="https://img.itch.zone/aW1hZ2UvMTAzMDc1Mi81ODg2OTk2LnBuZw==/794x1000/iHaFqp.png" width="400">
+<img src="https://img.itch.zone/aW1hZ2UvMTAzMDc1Mi81ODg2OTkwLnBuZw==/794x1000/GfBx7U.png" width="400">
 
 ## Prop abilities
 - Try to find traps to place for seekers
