@@ -1,4 +1,4 @@
-# Prop and Seek
+# Prop n' Seek
 
 Top down 2D prop hunt multiplayer game (web or mobile based). Play in teams switching between props and seekers (if you want to play more than one round), see who wins!
 
