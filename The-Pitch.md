@@ -1,6 +1,6 @@
-# Prop n' Seek / propnseek.io
+# Prop n' Seek
 
-Top down 2D prop hunt multiplayer game (web or mobile based). Play in teams switching between props and seekers (if you want to play more than one round), see who wins!
+Top down 2D prop hunt multiplayer game (web or mobile based). Play in teams switching between props and seekers (if you want to play more than one round), see who wins! propnseek.io
 
 <img src="https://img.itch.zone/aW1hZ2UvMTAzMDc1Mi81ODg2OTk2LnBuZw==/794x1000/iHaFqp.png" width="400">
 <img src="https://img.itch.zone/aW1hZ2UvMTAzMDc1Mi81ODg2OTkwLnBuZw==/794x1000/GfBx7U.png" width="400">
